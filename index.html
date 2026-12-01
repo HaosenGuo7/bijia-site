@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>寻货比价助手</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #1f2328; --muted: #57606a; --line: #d0d7de; --brand: #1f6feb; --bg: #ffffff; --soft: #f6f8fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.7 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 28px; margin: 0; }
+  .tagline { color: var(--muted); margin: 4px 0 0; }
+  h2 { font-size: 19px; margin: 36px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  ul { padding-left: 1.2em; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .note { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="寻货比价助手图标">
+    <div>
+      <h1>寻货比价助手</h1>
+      <p class="tagline">自用的企业采购选品与比价工具</p>
+    </div>
+  </header>
+
+  <h2>这是什么</h2>
+  <p>寻货比价助手是我们内部使用的采购辅助工具。采购人员输入要采购的商品（名称、规格、数量）后，工具按关键词查询各电商平台公开的商品信息（标题、价格、销量、店铺），汇总成比价表，帮助我们在采购时筛选货源、比较价格。</p>
+
+  <h2>主要功能</h2>
+  <ul>
+    <li>按关键词查询商品的公开价格、销量和店铺信息</li>
+    <li>按采购需求筛选、整理候选商品</li>
+    <li>生成比价表，供采购人员决策</li>
+  </ul>
+
+  <h2>使用说明</h2>
+  <div class="note">
+    <ul>
+      <li>本工具仅供内部采购使用，<strong>不对外提供服务</strong>，不面向公众开放注册。</li>
+      <li>只使用平台开放接口返回的公开商品信息，不获取任何用户隐私数据。</li>
+      <li>不用于刷单、虚假交易，不转售或公开发布数据。</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>联系方式：<a href="mailto:admin@phiotdr.com">admin@phiotdr.com</a></p>
+    <p>© 2026 寻货比价助手</p>
+  </footer>
+</main>
+</body>
+</html>
