@@ -3,23 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>寻货比价助手</title>
+<title>寻货比价助手 · 劳保与安全防护用品选购指南</title>
+<meta name="description" content="劳保与安全防护用品选购指南：安全帽、防护手套、反光背心、安全鞋怎么看标准、怎么选，并附淘宝、天猫商品推荐。本站含推广链接。">
 <link rel="icon" href="icon.png">
 <style>
-  :root { --ink: #1f2328; --muted: #57606a; --line: #d0d7de; --brand: #1f6feb; --bg: #ffffff; --soft: #f6f8fa; }
+  :root {
+    --ink: #1f2328; --muted: #57606a; --line: #d0d7de; --soft: #f6f8fa;
+    --brand: #1f5fbf; --brand-ink: #ffffff; --notice: #fff8e6; --notice-line: #f0c36d;
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
+  body { margin: 0; background: #ffffff; color: var(--ink);
          font: 16px/1.7 -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
-  header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
-  header img { width: 64px; height: 64px; border-radius: 14px; }
-  h1 { font-size: 28px; margin: 0; }
-  .tagline { color: var(--muted); margin: 4px 0 0; }
-  h2 { font-size: 19px; margin: 36px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  a { color: var(--brand); }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 56px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+  header img { width: 56px; height: 56px; border-radius: 12px; flex: none; }
+  h1 { font-size: 26px; margin: 0; line-height: 1.3; }
+  .tagline { color: var(--muted); margin: 2px 0 0; }
+  nav.toc { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 20px; font-size: 15px; }
+  .notice { background: var(--notice); border: 1px solid var(--notice-line); border-radius: 8px;
+            padding: 12px 16px; font-size: 14.5px; }
+  .notice strong { margin-right: 4px; }
+  h2 { font-size: 20px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 0 0 6px; }
   ul { padding-left: 1.2em; margin: 8px 0; }
   li { margin: 4px 0; }
-  .note { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+  .guide { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: #fff; }
+  .guide ul { font-size: 15px; }
+  .std { font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .tabs button { font: inherit; font-size: 14px; padding: 4px 14px; border-radius: 999px; cursor: pointer;
+                 border: 1px solid var(--line); background: #fff; color: var(--ink); }
+  .tabs button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  @media (min-width: 640px) {
+    .grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+  }
+  .card { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex;
+          flex-direction: column; background: #fff; }
+  .card .pic { position: relative; aspect-ratio: 1 / 1; background: var(--soft); }
+  .card .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ad { position: absolute; top: 8px; left: 8px; font-size: 12px; line-height: 1; padding: 4px 6px;
+        border-radius: 4px; background: rgba(31, 35, 40, .78); color: #fff; }
+  .card .body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .card .title { font-size: 15px; font-weight: 600; line-height: 1.45; margin: 0;
+                 display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .shop, .card .when { font-size: 13px; color: var(--muted); margin: 0; }
+  .card .reason { font-size: 14px; margin: 2px 0 0; }
+  .card .price { font-size: 18px; font-weight: 700; margin: 6px 0 0; }
+  .card .price small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 4px; }
+  .card .go { margin-top: auto; display: block; text-align: center; text-decoration: none; padding: 8px 0;
+              border-radius: 6px; background: var(--brand); color: var(--brand-ink); font-size: 15px; }
+  .empty { border: 1px dashed var(--line); border-radius: 10px; padding: 28px 16px; text-align: center;
+           color: var(--muted); }
+  dl.faq dt { font-weight: 600; margin-top: 14px; }
+  dl.faq dd { margin: 4px 0 0; }
   footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer p { margin: 4px 0; }
 </style>
 </head>
 <body>
@@ -28,33 +69,182 @@
     <img src="icon.png" alt="寻货比价助手图标">
     <div>
       <h1>寻货比价助手</h1>
-      <p class="tagline">自用的企业采购选品与比价工具</p>
+      <p class="tagline">劳保与安全防护用品选购指南 · 淘宝、天猫好物推荐</p>
     </div>
   </header>
 
-  <h2>这是什么</h2>
-  <p>寻货比价助手是我们内部使用的采购辅助工具。采购人员输入要采购的商品（名称、规格、数量）后，工具按关键词查询各电商平台公开的商品信息（标题、价格、销量、店铺），汇总成比价表，帮助我们在采购时筛选货源、比较价格。</p>
+  <nav class="toc" aria-label="页面导航">
+    <a href="#how">我们怎么挑</a>
+    <a href="#guide">选购指南</a>
+    <a href="#picks">推荐商品</a>
+    <a href="#faq">常见问题</a>
+  </nav>
 
-  <h2>主要功能</h2>
+  <p class="notice" id="disclosure"><strong>广告说明</strong>本站含推广链接。本站是淘宝联盟推广者（淘宝客），您通过本站链接到淘宝、天猫购买商品，我们可能获得平台支付的推广佣金，您支付的价格不变。本站不销售商品、不经手付款，交易、发货和售后由淘宝、天猫商家负责。</p>
+
+  <h2 id="how">我们怎么挑</h2>
   <ul>
-    <li>按关键词查询商品的公开价格、销量和店铺信息</li>
-    <li>按采购需求筛选、整理候选商品</li>
-    <li>生成比价表，供采购人员决策</li>
+    <li><strong>先看标准：</strong>只推荐详情页写明执行的国家标准、产品上有标识的商品。</li>
+    <li><strong>再看店铺：</strong>看店铺评分、开店时间和评价里反映的做工、尺码问题。</li>
+    <li><strong>同款比价：</strong>同类同规格对比多家店铺，记录当天看到的价格，并标出记录日期。</li>
+    <li><strong>说清用途：</strong>写明适用场景，不夸大防护能力，不写"全网最低"。</li>
   </ul>
 
-  <h2>使用说明</h2>
-  <div class="note">
-    <ul>
-      <li>本工具仅供内部采购使用，<strong>不对外提供服务</strong>，不面向公众开放注册。</li>
-      <li>只使用平台开放接口返回的公开商品信息，不获取任何用户隐私数据。</li>
-      <li>不用于刷单、虚假交易，不转售或公开发布数据。</li>
-    </ul>
+  <h2 id="guide">选购指南</h2>
+  <div class="guides">
+    <section class="guide">
+      <h3>安全帽</h3>
+      <p class="std">现行标准：GB 2811-2019《头部防护 安全帽》</p>
+      <ul>
+        <li>帽内标识要写明执行 GB 2811-2019，以及生产日期和厂家标注的有效期。</li>
+        <li>帽衬、下颏带要完整、能调节，戴上后低头不晃。</li>
+        <li>电工、高温、低温等特殊作业，按标识上的特殊性能（如电绝缘、阻燃、耐低温、侧向刚性）选择。</li>
+        <li>受过重击、出现裂纹或超过有效期，就要更换，不要继续使用。</li>
+      </ul>
+    </section>
+    <section class="guide">
+      <h3>防护手套</h3>
+      <p class="std">机械危害防护：GB 24541-2022《手部防护 机械危害防护手套》</p>
+      <ul>
+        <li>防割、防刺、耐磨，看标识上的各项防护等级，按作业风险选，不是越厚越好。</li>
+        <li>接触酸碱、溶剂等化学品，要选专门的化学防护手套，普通劳保手套不防化学品。</li>
+        <li>精细装配选贴合、灵活的款式，搬运选掌部加厚、防滑的款式。</li>
+      </ul>
+    </section>
+    <section class="guide">
+      <h3>反光背心 / 警示服</h3>
+      <p class="std">现行标准：GB 20653-2020《防护服装 职业用高可视性警示服》</p>
+      <ul>
+        <li>道路、夜间和车辆附近作业，选执行 GB 20653-2020 的高可视性警示服。</li>
+        <li>注意尺码：背心要罩在外衣外面，反光条不能被遮挡。</li>
+        <li>按标签说明洗涤，反光条发暗、开裂或脱落就要更换。</li>
+      </ul>
+    </section>
+    <section class="guide">
+      <h3>安全鞋</h3>
+      <p class="std">现行标准：GB 21148-2020《足部防护 安全鞋》</p>
+      <ul>
+        <li>看鞋上的性能标记，如防砸、防刺穿、防静电、电绝缘，按作业环境选。</li>
+        <li>防静电和电绝缘是两种不同的性能，不能互相代替。</li>
+        <li>试穿时留出脚趾空间，长时间站立选鞋底有缓冲的款式。</li>
+      </ul>
+    </section>
   </div>
 
+  <h2 id="picks">推荐商品</h2>
+  <div class="tabs" id="tabs" role="group" aria-label="按品类筛选"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>商品正在整理中，敬请期待。</p>
+
+  <h2 id="faq">常见问题</h2>
+  <dl class="faq">
+    <dt>通过本站链接购买，会多花钱吗？</dt>
+    <dd>不会。推广佣金由商家通过淘宝联盟支付，您付的价格和在淘宝、天猫直接购买一样。</dd>
+    <dt>为什么本站的价格和商品页不一样？</dt>
+    <dd>本站标的是记录当天看到的参考价。商家会随时调价、发券，实际价格以淘宝、天猫商品页为准。</dd>
+    <dt>售后找谁？</dt>
+    <dd>本站不卖货，也不经手付款。订单、发货和退换货，请联系购买的店铺或淘宝平台客服。</dd>
+    <dt>本站会收集我的个人信息吗？</dt>
+    <dd>不会。本站是静态网页，没有注册登录，不使用统计代码。点击链接进入淘宝、天猫后，适用对方的隐私政策。</dd>
+  </dl>
+
   <footer>
-    <p>联系方式：<a href="mailto:admin@phiotdr.com">admin@phiotdr.com</a></p>
+    <p>联系与合作：<a href="mailto:admin@phiotdr.com">admin@phiotdr.com</a></p>
+    <p>本站与淘宝、天猫无隶属关系。"淘宝""天猫"是其权利人的商标。</p>
     <p>© 2026 寻货比价助手</p>
   </footer>
 </main>
+
+<script src="products.js"></script>
+<script>
+(function () {
+  var CATEGORY_ORDER = ["安全帽", "防护手套", "反光背心", "安全鞋", "其他"];
+  var data = window.SITE_DATA || { products: [] };
+
+  function isValid(p) {
+    return p && typeof p.title === "string" && p.title.trim() !== "" &&
+           typeof p.link === "string" && p.link.indexOf("https://") === 0;
+  }
+
+  var products = (data.products || []).filter(function (p) {
+    if (isValid(p)) { return true; }
+    console.warn("products.js 中有一条商品缺少标题或 https 推广链接，已跳过：", p);
+    return false;
+  });
+
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) { node.className = cls; }
+    if (text !== undefined) { node.textContent = text; }
+    return node;
+  }
+
+  function card(p) {
+    var box = el("article", "card");
+    var pic = el("div", "pic");
+    if (p.image) {
+      var img = el("img");
+      img.src = p.image;
+      img.alt = p.title;
+      img.loading = "lazy";
+      img.referrerPolicy = "no-referrer";
+      pic.appendChild(img);
+    }
+    pic.appendChild(el("span", "ad", "广告"));
+    box.appendChild(pic);
+
+    var body = el("div", "body");
+    body.appendChild(el("h3", "title", p.title));
+    if (p.shop) { body.appendChild(el("p", "shop", "店铺：" + p.shop)); }
+    if (p.reason) { body.appendChild(el("p", "reason", p.reason)); }
+    if (typeof p.price === "number") {
+      var price = el("p", "price", "¥" + p.price.toFixed(2));
+      price.appendChild(el("small", "", "参考价"));
+      body.appendChild(price);
+    }
+    var recorded = p.recorded || data.updated;
+    body.appendChild(el("p", "when", (recorded ? recorded + " 记录，" : "") + "以淘宝、天猫页面为准"));
+    var go = el("a", "go", "去淘宝查看");
+    go.href = p.link;
+    go.target = "_blank";
+    go.rel = "sponsored nofollow noopener";
+    body.appendChild(go);
+    box.appendChild(body);
+    return box;
+  }
+
+  var grid = document.getElementById("grid");
+  var tabs = document.getElementById("tabs");
+  var empty = document.getElementById("empty");
+
+  function show(category) {
+    grid.textContent = "";
+    products
+      .filter(function (p) { return category === "全部" || (p.category || "其他") === category; })
+      .forEach(function (p) { grid.appendChild(card(p)); });
+    Array.prototype.forEach.call(tabs.children, function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.category === category));
+    });
+  }
+
+  if (products.length === 0) {
+    tabs.hidden = true;
+    empty.hidden = false;
+    return;
+  }
+
+  var present = CATEGORY_ORDER.filter(function (c) {
+    return products.some(function (p) { return (p.category || "其他") === c; });
+  });
+  ["全部"].concat(present).forEach(function (c) {
+    var b = el("button", "", c);
+    b.type = "button";
+    b.dataset.category = c;
+    b.addEventListener("click", function () { show(c); });
+    tabs.appendChild(b);
+  });
+  show("全部");
+})();
+</script>
 </body>
 </html>
